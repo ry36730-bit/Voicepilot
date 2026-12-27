@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VoicePilot</string>
+    <string name="accessibility_service_label">VoicePilot Screen Control</string>
+    <string name="accessibility_service_description">Lets VoicePilot execute voice commands on your screen such as Back, Home, scrolling, tapping visible buttons, and typing into the focused text field. Runs only when you speak a command.</string>
+    <string name="widget_label">VoicePilot Mic</string>
+    <string name="hint_type_command">Or type a command (e.g. flashlight on)</string>
+    <string name="cheatsheet_body">• Apps: "open YouTube", "WhatsApp kholo", "open Settings"\n• Screen: "back", "home", "recents", "notifications", "quick settings", "lock screen", "screenshot", "scroll down / up", "tap Send", "type hello world"\n• Device: "flashlight on / off", "volume 50%", "mute", "brightness 70%", "Wi-Fi", "Bluetooth", "set alarm 7 am", "set timer 5 minutes", "take a photo"\n• Calls &amp; Chat: "call Mom", "whatsapp Rahul saying I am coming", "text Mom saying reached home"\n• Media &amp; Web: "play / pause", "next song", "search YouTube for lo-fi", "navigate to airport", "google weather"\n• Routines: "good morning", "night mode", "driving mode", "focus mode"</string>
+</resources>
